@@ -5,3 +5,10 @@ export type Habit = {
   frequency: "daily" | "weekly";
   completed: boolean;
 };
+
+export type Todo = {
+  userId: number;
+  id: number;
+  title: string;
+  completed: boolean;
+};
